@@ -1,0 +1,10 @@
+streamlit>=1.67,<2
+yfinance>=1.8
+pandas>=2.0
+numpy
+plotly
+statsmodels>=0.14
+requests
+google-genai>=3.6
+httpx2>=2.16
+anthropic>=2.14
